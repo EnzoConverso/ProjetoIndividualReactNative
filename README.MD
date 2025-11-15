@@ -20,7 +20,7 @@ Abaixo, o comparativo entre as telas de referência e o resultado desenvolvido:
 
 1. **Clone o repositório:**
 ```bash
-git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
+git clone https://github.com/EnzoConverso/ProjetoIndividualReactNative.git
 ````
 
 2.  **Instale as dependências:**
