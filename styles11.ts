@@ -1,0 +1,185 @@
+import { StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: '#ffffff',
+    position: 'relative',
+  },
+  mapContainer: {
+    height: '35%',
+    width: '100%',
+    position: 'relative',
+  },
+  mapBackground: {
+    width: '100%',
+    height: '100%',
+  },
+  contentBody: {
+    flex: 1,
+    paddingHorizontal: 16,
+    paddingTop: 16,
+  },
+  trailTitle: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: '#222',
+    marginBottom: 20,
+    lineHeight: 26,
+  },
+  statsContainer: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    marginBottom: 16,
+  },
+  statBoxFirst: {
+    flex: 1,
+    alignItems: 'flex-start',
+    justifyContent: 'center',
+  },
+  statIcon: {
+    width: 32,
+    height: 32,
+    resizeMode: 'contain',
+    marginBottom: 4,
+  },
+  statBox: {
+    flex: 1,
+    paddingLeft: 12,
+    borderLeftWidth: 1,
+    borderLeftColor: '#eee',
+    justifyContent: 'center',
+  },
+  statLabel: {
+    fontSize: 12,
+    color: '#888',
+    marginBottom: 2,
+  },
+  statValueText: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    color: '#333',
+  },
+  divider: {
+    height: 1,
+    backgroundColor: '#f0f0f0',
+    marginBottom: 16,
+  },
+  sectionLabel: {
+    fontSize: 11,
+    fontWeight: 'bold',
+    color: '#888',
+    marginBottom: 10,
+  },
+  authorRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    marginBottom: 24,
+  },
+  authorAvatar: {
+    width: 50,
+    height: 50,
+    borderRadius: 25,
+    marginRight: 12,
+    backgroundColor: '#ccc',
+  },
+  authorInfo: {
+    justifyContent: 'center',
+  },
+  authorName: {
+    fontSize: 16,
+    fontWeight: 'bold',
+    color: '#222',
+  },
+  premiumBadge: {
+    backgroundColor: '#FFC107',
+    paddingHorizontal: 5,
+    paddingVertical: 2,
+    borderRadius: 4,
+    alignSelf: 'flex-start',
+    marginVertical: 3,
+  },
+  premiumText: {
+    fontSize: 10,
+    fontWeight: 'bold',
+    color: '#fff',
+  },
+  linkText: {
+    color: '#4a892c',
+    fontSize: 12,
+    marginTop: 2,
+  },
+  actionButtonsRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+  },
+  greenActionButton: {
+    flex: 1.2,
+    backgroundColor: '#4a892c',
+    paddingVertical: 14,
+    borderRadius: 30,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginRight: 10,
+    elevation: 2,
+  },
+  greenButtonText: {
+    color: '#fff',
+    fontWeight: 'bold',
+    fontSize: 15,
+  },
+  outlineActionButton: {
+    flex: 1,
+    backgroundColor: '#fff',
+    paddingVertical: 14,
+    borderRadius: 30,
+    alignItems: 'center',
+    justifyContent: 'center',
+    borderWidth: 1,
+    borderColor: '#4a892c',
+  },
+  outlineButtonText: {
+    color: '#4a892c',
+    fontWeight: 'bold',
+    fontSize: 14,
+  },
+  footerNav: {
+    flexDirection: 'row',
+    justifyContent: 'space-around',
+    borderTopWidth: 1,
+    borderTopColor: '#eee',
+    paddingTop: 10,
+    paddingBottom: 25,
+    backgroundColor: '#ffffff',
+    position: 'absolute',
+    bottom: 0,
+    left: 0,
+    right: 0,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: -1 },
+    shadowOpacity: 0.1,
+    shadowRadius: 2,
+    elevation: 3,
+  },
+  navButton: {
+    alignItems: 'center',
+    flex: 1,
+  },
+  navIcon: {
+    width: 24,
+    height: 24,
+    marginBottom: 2,
+    tintColor: '#888',
+  },
+  navText: {
+    fontSize: 12,
+    color: '#888',
+  },
+  navTextActive: {
+    color: '#4a892c',
+    fontWeight: 'bold',
+  },
+});
+
+export default styles;
