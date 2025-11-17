@@ -13,7 +13,7 @@ O objetivo foi replicar o design visual (Pixel Perfect) de duas telas principais
 
 - **Tela de Detalhes da Trilha**
   - Implementação: `App11.tsx`
-  - Estilos: `styles.ts` (compartilhado)
+  - Estilos: `styles11.ts` 
 
 ---
 
